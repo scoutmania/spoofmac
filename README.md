@@ -23,10 +23,11 @@ to spoof your MAC address, run
   spoofmac
   ```
 
+then run macchanger -s {interface name}. if your current MAC and permanent MAC are different, then it worked.
+
+
 to reset your MAC to your permanent one, run
 
 ```bash
   resetmac
   ```
-
-then run macchanger -s {interface name}. if your current MAC and permanent MAC are different, then it worked.
